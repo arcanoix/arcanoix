@@ -50,12 +50,12 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed to [arcanoix/dgbakerycake-recetario-app](https://github.com/arcanoix/dgbakerycake-recetario-app): `feat(ui): credit Arcanoix in the sidebar footer`
-2. 🔨 Pushed to [arcanoix/dgbakerycake-recetario-app](https://github.com/arcanoix/dgbakerycake-recetario-app): `fix(ui): credit Arcanoix in the landing footer`
-3. 🔨 Pushed to [arcanoix/tasas-ve-mcp](https://github.com/arcanoix/tasas-ve-mcp): `up`
-4. 🔨 Pushed to [arcanoix/dgbakerycake-recetario-app](https://github.com/arcanoix/dgbakerycake-recetario-app): `fix(ui): point Arcanoix credits to the developer site`
-5. 🔒 Closed issue [#9](https://github.com/arcanoix/dgbakerycake-recetario-app/issues/9) in [arcanoix/dgbakerycake-recetario-app](https://github.com/arcanoix/dgbakerycake-recetario-app)
-6. 🍴 Forked [paulakunning/ai-engineering-path](https://github.com/arcanoix/ai-engineering-path)
+1. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `fix(projects): remove DgCost repository link`
+2. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `fix(projects): update DgCost description for gastron...`
+3. ⭐ Starred [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)
+4. 🔨 Pushed to [arcanoix/tasas-ve-mcp](https://github.com/arcanoix/tasas-ve-mcp): `up`
+5. 🍴 Forked [paulakunning/ai-engineering-path](https://github.com/arcanoix/ai-engineering-path)
+6. ⭐ Starred [paulakunning/ai-engineering-path](https://github.com/paulakunning/ai-engineering-path)
 <!--END_SECTION:activity-->
 
 ---
