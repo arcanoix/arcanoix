@@ -50,12 +50,12 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🍴 Forked [scrolltide/ai-studio-skill](https://github.com/arcanoix/ai-studio-skill)
-2. ⭐ Starred [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
-3. ⭐ Starred [openchamber/openchamber](https://github.com/openchamber/openchamber)
-4. ⭐ Starred [wilcarjose/ai-protocol](https://github.com/wilcarjose/ai-protocol)
-5. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `fix(projects): remove DgCost repository link`
-6. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `fix(projects): update DgCost description for gastron...`
+1. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #7 from arcanoix/cursor/hero-head...`
+2. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #1 from arcanoix/cursor/portfolio...`
+3. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #6 from arcanoix/cursor/fix-conta...`
+4. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `feat: present the practice as a company site`
+5. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #5 from arcanoix/cursor/fix-whats...`
+6. 💪 Opened PR [#8](https://github.com/arcanoix/dgbackerycake/pull/8) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
 <!--END_SECTION:activity-->
 
 ---
