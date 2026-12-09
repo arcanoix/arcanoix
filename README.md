@@ -50,12 +50,12 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #7 from arcanoix/cursor/hero-head...`
-2. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #1 from arcanoix/cursor/portfolio...`
-3. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #6 from arcanoix/cursor/fix-conta...`
-4. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `feat: present the practice as a company site`
-5. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #5 from arcanoix/cursor/fix-whats...`
-6. 💪 Opened PR [#8](https://github.com/arcanoix/dgbackerycake/pull/8) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+1. 🔨 Pushed to [arcanoix/crud-symphony](https://github.com/arcanoix/crud-symphony): `Merge pull request #28 from arcanoix/cursor/remove-c...`
+2. 🔨 Pushed to [arcanoix/api-rest-symfony](https://github.com/arcanoix/api-rest-symfony): `Merge pull request #1 from arcanoix/cursor/remove-co...`
+3. 🔨 Pushed to [arcanoix/rntify](https://github.com/arcanoix/rntify): `Merge pull request #1 from arcanoix/cursor/untrack-e...`
+4. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #5 from arcanoix/cursor/apex-cano...`
+5. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #6 from arcanoix/cursor/ga-intern...`
+6. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `chore: limpia atributos y comentarios obsoletos de R...`
 <!--END_SECTION:activity-->
 
 ---
