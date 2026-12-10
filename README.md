@@ -50,12 +50,12 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed to [arcanoix/crud-symphony](https://github.com/arcanoix/crud-symphony): `Merge pull request #28 from arcanoix/cursor/remove-c...`
-2. 🔨 Pushed to [arcanoix/api-rest-symfony](https://github.com/arcanoix/api-rest-symfony): `Merge pull request #1 from arcanoix/cursor/remove-co...`
-3. 🔨 Pushed to [arcanoix/rntify](https://github.com/arcanoix/rntify): `Merge pull request #1 from arcanoix/cursor/untrack-e...`
-4. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #5 from arcanoix/cursor/apex-cano...`
-5. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #6 from arcanoix/cursor/ga-intern...`
-6. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `chore: limpia atributos y comentarios obsoletos de R...`
+1. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `chore: remove case studies variant picker harness`
+2. 🔨 Pushed to [arcanoix/crud-symphony](https://github.com/arcanoix/crud-symphony): `Merge pull request #28 from arcanoix/cursor/remove-c...`
+3. 🔨 Pushed to [arcanoix/api-rest-symfony](https://github.com/arcanoix/api-rest-symfony): `Merge pull request #1 from arcanoix/cursor/remove-co...`
+4. 🔨 Pushed to [arcanoix/rntify](https://github.com/arcanoix/rntify): `Merge pull request #1 from arcanoix/cursor/untrack-e...`
+5. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #5 from arcanoix/cursor/apex-cano...`
+6. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #6 from arcanoix/cursor/ga-intern...`
 <!--END_SECTION:activity-->
 
 ---
