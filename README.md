@@ -50,12 +50,12 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui)
-2. 💪 Opened PR [#10](https://github.com/arcanoix/dgbackerycake/pull/10) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
-3. 💪 Opened PR [#9](https://github.com/arcanoix/dgbackerycake/pull/9) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
-4. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #7 from arcanoix/cursor/consultor...`
-5. 💪 Opened PR [#7](https://github.com/arcanoix/gustavoherrera.dev/pull/7) in [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev)
-6. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `chore: remove case studies variant picker harness`
+1. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #10 from arcanoix/cursor/ajustar-...`
+2. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `dgbakerycake case studies`
+3. ⭐ Starred [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui)
+4. 💪 Opened PR [#10](https://github.com/arcanoix/dgbackerycake/pull/10) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+5. 💪 Opened PR [#9](https://github.com/arcanoix/dgbackerycake/pull/9) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+6. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #7 from arcanoix/cursor/consultor...`
 <!--END_SECTION:activity-->
 
 ---
