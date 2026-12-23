@@ -1,35 +1,53 @@
-# Gustavo Herrera
+<h1 align="center">Hi 👋, I'm Gustavo Herrera</h1>
+<h3 align="center">AI Senior Engineer</h3>
 
-**Senior AI Engineer · Software Architect**
+<p align="center">
+  Building robust web applications, scalable REST APIs, and distributed architectures for over 15 years.<br>
+  Specialized in Laravel, React, Go, and cloud-native solutions &mdash; from business automation to high-concurrency SaaS platforms.
+</p>
 
-I build web products, APIs, and distributed systems. Over 15 years in software engineering, I’ve led work on electronic invoicing at Tecnofact (CFDI 4.0), built Go microservices on Kubernetes, and delivered SaaS products for international clients.
+<p align="center">
+  <a href="https://gustavoherrera.dev"><img src="https://img.shields.io/badge/Website-gustavoherrera.dev-61dafb?style=for-the-badge&logo=googlechrome&logoColor=20232a" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/thavoo/"><img src="https://img.shields.io/badge/LinkedIn-Gustavo_Herrera-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:gustavoh.2312@gmail.com"><img src="https://img.shields.io/badge/Email-gustavoh.2312@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://dev.to/arcanoix"><img src="https://img.shields.io/badge/Dev.to-arcanoix-0a0a0a?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
+  <a href="https://www.freelancer.com/u/gustavoherrera84"><img src="https://img.shields.io/badge/Freelancer-5.0%20★-29b2fe?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer" /></a>
+</p>
 
-[Website](https://gustavoherrera.dev) · [LinkedIn](https://www.linkedin.com/in/thavoo/) · [Email](mailto:gustavoh.2312@gmail.com) · [DEV](https://dev.to/arcanoix) · [Freelancer](https://www.freelancer.com/u/gustavoherrera84)
+---
 
-Based in Venezuela · Available for remote work worldwide
+### 👨‍💻 Executive Summary
 
-## Recent work · November 23–December 23, 2026
+- 🏢 **Senior Director of Software Engineering** at **Tecnofact**: Led mission-critical electronic billing platforms (CFDI 4.0), microservices in Go, and Kubernetes infrastructure handling 300 tps with high availability.
+- 💼 **15+ Years Experience**: Architecting SaaS, enterprise financial tools, and high-performance fullstack systems for international clients.
+- 🚀 **Core Competencies**: Clean & Hexagonal Architecture, RESTful API design, Microservices, CI/CD, Containerization, and Performance Optimization.
+- 📍 **Location**: Venezuela &middot; Available for global remote opportunities.
 
-- **[gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev):** Expanded the Spanish site with [service pages, a blog, and a diagnostic worksheet](https://github.com/arcanoix/gustavoherrera.dev/pull/7). Updated GA4 to [record one contact event per click and distinguish internal traffic](https://github.com/arcanoix/gustavoherrera.dev/pull/6).
-- **[DGBakeryCake](https://github.com/arcanoix/dgbackerycake):** Launched a [weekly recipe collection](https://github.com/arcanoix/dgbackerycake/pull/2), published the [Venezuelan torta negra recipe](https://github.com/arcanoix/dgbackerycake/pull/9), and fixed [narrow-screen overflow and layout shift](https://github.com/arcanoix/dgbackerycake/pull/6).
+---
 
-## Selected projects
+### 🛠️ Tech Stack & Skills
 
-| Project | What it does | Links |
-| --- | --- | --- |
-| **DgCost** | Recipe costing and pricing for culinary entrepreneurs. | [Live app](https://www.dgcost.online/) |
-| **FogonIA** | Restaurant operations and analytics. | [Live app](https://www.contar.online/) |
-| **DGBakeryCake** | Astro site and recipe collection for an artisan bakery. | [Live site](https://www.dgbakerycake.com/) · [Code](https://github.com/arcanoix/dgbackerycake) |
-| **gustavoherrera.dev** | My consulting practice, case studies, and technical writing. | [Live site](https://gustavoherrera.dev) · [Code](https://github.com/arcanoix/gustavoherrera.dev) |
+| Domain | Technologies |
+| :--- | :--- |
+| **Backend** | `Laravel` `PHP 8` `Go` `Node.js` `Python` `Django` `Spring Boot` `REST APIs` |
+| **Frontend & Mobile** | `React` `Next.js` `TypeScript` `Vue.js` `Astro` `Tailwind CSS` `Flutter` `React Native` |
+| **DevOps & Cloud** | `Docker` `Kubernetes` `Linux` `Nginx` `Jenkins` `GitHub Actions` `Git` |
+| **Databases** | `PostgreSQL` `MySQL` `MongoDB` `Firebase` |
 
-## Core stack
+---
 
-- **Backend:** Go, Laravel/PHP, Node.js, Python, PostgreSQL, REST APIs
-- **Frontend:** TypeScript, React, Next.js, Astro, Tailwind CSS
-- **Infrastructure:** Docker, Kubernetes, Linux, GitHub Actions
+### 🚀 Featured Projects
 
-<details>
-<summary>GitHub activity feed</summary>
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[DgCost](https://www.dgcost.online/)** | Cost calculation and pricing tool designed for culinary entrepreneurs. | `TypeScript` `Next.js` `PLpgSQL` | [Demo](https://www.dgcost.online/) &middot; [Code](https://github.com/arcanoix/dgbakerycake-recetario-app) |
+| **[FogonIA](https://www.contar.online/)** | Restaurant management SaaS for operational workflow and analytics. | `Next.js` `Node.js` `Tailwind CSS` | [Demo](https://www.contar.online/) |
+| **[DGBakeryCake](https://www.dgbakerycake.com/)** | Commercial landing and showcase platform for artisan bakery products. | `Next.js` `JavaScript` `CSS` | [Demo](https://www.dgbakerycake.com/) |
+| **[gustavoherrera.dev](https://gustavoherrera.dev)** | Personal portfolio, technical articles, and architecture showcase. | `Astro` `TypeScript` `Tailwind CSS` | [Website](https://gustavoherrera.dev) &middot; [Code](https://github.com/arcanoix/gustavoherrera.dev) |
+
+---
+
+### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
 1. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #10 from arcanoix/cursor/ajustar-...`
@@ -40,4 +58,19 @@ Based in Venezuela · Available for remote work worldwide
 6. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #7 from arcanoix/cursor/consultor...`
 <!--END_SECTION:activity-->
 
-</details>
+---
+
+<h2 align="center">⚡ Stats & Contributions ⚡</h2>
+
+<p align="center">
+  <img height="195" src="https://github-stats-extended.vercel.app/api?username=arcanoix&show_icons=true&title_color=61dafb&icon_color=61dafb&text_color=ffffff&bg_color=20232a&hide_border=true" alt="GitHub Stats" />
+  <img height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arcanoix&hide=c%23,powershell,Mathematica,Ruby,Objective-C,Objective-C%2b%2b,Cuda&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&hide_border=true&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img height="195" src="https://github-readme-streak-stats.herokuapp.com/?user=arcanoix&theme=react-dark&background=20232a&border=61dafb&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=arcanoix&label=Profile%20Views&color=61dafb&style=flat-square" alt="Profile Views" />
+</p>
