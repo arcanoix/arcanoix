@@ -50,12 +50,12 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)
-2. 🔨 Pushed to [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake): `Merge pull request #10 from arcanoix/cursor/ajustar-...`
-3. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `dgbakerycake case studies`
-4. ⭐ Starred [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui)
-5. 💪 Opened PR [#10](https://github.com/arcanoix/dgbackerycake/pull/10) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
-6. 💪 Opened PR [#9](https://github.com/arcanoix/dgbackerycake/pull/9) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+1. 💪 Opened PR [#15](https://github.com/arcanoix/dgbackerycake/pull/15) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+2. 💪 Opened PR [#14](https://github.com/arcanoix/dgbackerycake/pull/14) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+3. 💪 Opened PR [#9](https://github.com/arcanoix/gustavoherrera.dev/pull/9) in [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev)
+4. 💪 Opened PR [#13](https://github.com/arcanoix/dgbackerycake/pull/13) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+5. 💪 Opened PR [#8](https://github.com/arcanoix/gustavoherrera.dev/pull/8) in [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev)
+6. 💪 Opened PR [#12](https://github.com/arcanoix/dgbackerycake/pull/12) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
 <!--END_SECTION:activity-->
 
 ---
