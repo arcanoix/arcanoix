@@ -50,12 +50,12 @@
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#15](https://github.com/arcanoix/dgbackerycake/pull/15) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
-2. 💪 Opened PR [#14](https://github.com/arcanoix/dgbackerycake/pull/14) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
-3. 💪 Opened PR [#9](https://github.com/arcanoix/gustavoherrera.dev/pull/9) in [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev)
-4. 💪 Opened PR [#13](https://github.com/arcanoix/dgbackerycake/pull/13) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
-5. 💪 Opened PR [#8](https://github.com/arcanoix/gustavoherrera.dev/pull/8) in [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev)
-6. 💪 Opened PR [#12](https://github.com/arcanoix/dgbackerycake/pull/12) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+1. ⭐ Starred [fluyeporlaweb/awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack)
+2. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `Merge pull request #9 from arcanoix/cursor/publish-a...`
+3. 🔨 Pushed to [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev): `feat: unify GH brand mark, favicons, manifest, and O...`
+4. 💪 Opened PR [#15](https://github.com/arcanoix/dgbackerycake/pull/15) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+5. 💪 Opened PR [#14](https://github.com/arcanoix/dgbackerycake/pull/14) in [arcanoix/dgbackerycake](https://github.com/arcanoix/dgbackerycake)
+6. 💪 Opened PR [#9](https://github.com/arcanoix/gustavoherrera.dev/pull/9) in [arcanoix/gustavoherrera.dev](https://github.com/arcanoix/gustavoherrera.dev)
 <!--END_SECTION:activity-->
 
 ---
